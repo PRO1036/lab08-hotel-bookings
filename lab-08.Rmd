@@ -1,0 +1,56 @@
+---
+title: "Lab 08 - Hotel Bookings"
+author: "Insert your name here"
+date: "Insert date here"
+output: github_document
+---
+
+## Chargement des packages
+
+```{r load-packages, message=FALSE}
+library(tidyverse)
+library(tidymodels)
+library(lubridate)
+```
+
+# Exercices
+
+## Importation des données
+
+```{r data-import}
+hotels <- read_csv("https://raw.githubusercontent.com/rfordatascience/tidytuesday/master/data/2020/2020-02-11/hotels.csv")
+```
+
+## Analyse exploratoire
+
+### Exercice 1
+
+Remplacez ce texte par vos réponses aux questions.
+Ajoutez les blocs de code nécessaires.
+N'oubliez pas d'étiqueter vos blocs de code.
+
+## Modélisation
+
+### Exercice 2 - Séparation des données
+
+```{r}
+set.seed(1036)  # pour la reproductibilité
+```
+
+Remplacez ce texte par vos réponses aux questions.
+Ajoutez les blocs de code nécessaires.
+N'oubliez pas d'étiqueter vos blocs de code.
+
+### Exercice 3 - Entrainement et évaluation du modèle
+
+Remplacez ce texte par vos réponses aux questions.
+Ajoutez les blocs de code nécessaires.
+N'oubliez pas d'étiqueter vos blocs de code.
+
+### Exercice 4 - Prédiction de la présence d'enfants
+
+Remplacez ce texte par vos réponses aux questions.
+Ajoutez les blocs de code nécessaires.
+N'oubliez pas d'étiqueter vos blocs de code.
+
+
